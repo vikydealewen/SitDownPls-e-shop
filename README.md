@@ -56,7 +56,6 @@
    $ npm run start
    ```
    или
-
    ```
    $ gulp
    ```
@@ -69,8 +68,7 @@
    ```
    $ npm run build
    ```
-  или
-
+   или
    ```
    $ gulp build
    ```
