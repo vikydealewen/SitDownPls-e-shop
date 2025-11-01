@@ -1,0 +1,216 @@
+.catalog {
+  padding-top: 20px;
+
+  &__container {
+    grid-template-areas: 
+    "catalog-left catalog-left catalog-left catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top"
+    "catalog-left catalog-left catalog-left catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom";
+    grid-template-rows: auto auto;
+    row-gap: 0;
+  
+    @include lg {
+      grid-template-areas: 
+      "catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top catalog-right-top"
+      "catalog-left catalog-left catalog-left catalog-left catalog-left catalog-left catalog-left catalog-left catalog-left"
+      "catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom catalog-right-bottom";
+      grid-template-rows: auto auto auto;
+      row-gap: 24px;
+    }
+
+    @include sm {
+      row-gap: 0;
+    }
+  }
+
+  &__breadcrumps {
+    margin-bottom: 31px;
+  }
+
+  &__left {
+    flex-direction: column;
+    justify-content: space-between;
+    grid-area: catalog-left;
+    padding-bottom: 64px;
+
+    @include lg {
+      padding: 0;
+    }
+  }
+
+  &__right-top {
+    align-items: center;
+    grid-area: catalog-right-top;
+    margin-bottom: 24px;
+
+    @include lg {
+      margin-bottom: 0;
+    }
+  }
+
+  &__content {
+    grid-area: catalog-right-bottom;
+  }
+
+  &__title {
+    margin: 0;
+    margin-right: 17px;
+    font-weight: 400;
+    font-size: var(--subtitle-size);
+    line-height: 130%;
+    color: var(--black-color);
+
+    @include sm {
+      margin-bottom: 24px;
+    }
+  }
+
+  &__subtitle {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 130%;
+    color: var(--dark-color);
+
+    @include lg {
+      display: none;
+    }
+  }
+
+  &__swiper {
+    padding-bottom: 32px;
+  }
+
+  &__swiper-wrapper .swiper-slide {
+    height: 420px !important;
+
+    @include sm {
+      height: 278px !important;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .swiper-pagination-bullet {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
+    padding: 8px 11px;
+    outline: 2px solid var(--purple-color);
+    border: none;
+    border-radius: 10px;
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+    font-weight: 600;
+    font-size: var(--main-size);
+    line-height: 100%;
+    color: var(--purple-color);
+    background-color: transparent;
+    opacity: 1;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out, outline 0.2s ease-in-out;
+
+    &-active {
+      outline: 2px solid var(--dark-purple-color);
+      color: var(--white-color);
+      background-color: var(--dark-purple-color);
+    }
+
+    &:not(:last-child) {
+      margin-right: 16px !important;
+    }
+  
+    &:focus-visible {
+      outline: 2px solid var(--dark-purple-color);
+      color: var(--white-color);
+      background-color: var(--light-purple-color);
+    }
+        
+    &:active {
+      outline-color: var(--dark-purple-color);
+      color: var(--white-color);
+      background-color: var(--dark-purple-color);
+    }
+
+    @include hover {
+      color: var(--white-color);
+      background-color: var(--purple-color);
+    }
+  }
+
+  // карточки 
+
+  &__item-info {
+    margin-bottom: 23px;
+
+    @include sm {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__item-title {
+    margin-bottom: 23px;
+
+    @include sm {
+      margin-bottom: 16px;
+      font-size: var(--main-size);
+    }
+  }
+
+  &__card {
+    padding: 66px 30px 30px;
+    height: 100%;
+
+    @include sm {
+      justify-content: space-between;
+      padding: 16px;
+      padding-top: 43px;
+    }
+  }
+
+  &__picture {
+    margin: auto -13px 16px;
+
+    @include sm {
+      margin: 0;
+      margin-top: auto;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    max-height: 130px;
+    object-fit: contain;
+    
+    @include sm {
+      max-height: 53px;
+    }
+  }
+
+  &__btn {
+    @include sm {
+      align-self: center;
+      padding: 12px 25px;
+    }
+  }
+
+  &__pages {
+    align-items: center;
+    justify-content: center;
+  }
+
+  
+  @include md {
+    padding-top: 21px;
+  }
+
+  @include sm {
+    padding-top: 23px;
+  }
+}

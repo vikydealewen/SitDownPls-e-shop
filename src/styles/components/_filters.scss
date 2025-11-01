@@ -1,0 +1,129 @@
+.filters {
+  &__list {
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    @include lg {
+      flex-direction: row;
+    }
+  }
+
+  &__item:not(:last-child) {
+    margin-bottom: 26px;
+
+    @include lg {
+      margin-right: 45px;
+      margin-bottom: 0;
+    }
+
+    @include sm {
+      margin-right: 30px;
+      margin-bottom: 18px;
+    }
+  }
+
+  &__price {
+    @include lg {
+      padding-left: 40px;
+    }
+   
+    @include sm {
+      padding: 0;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 9px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: var(--main-size);
+    line-height: 130%;
+    color: var(--dark-grey-color);
+
+    @include sm {
+      margin-bottom: 7px;
+    }
+  }
+
+  &__title-price {
+    margin-bottom: 5px;
+  }
+
+  &__options {
+    flex-direction: column;
+  }
+
+  @include sm {
+    margin-bottom: 32px;
+  }
+}
+
+.option {
+  &:not(:last-child) {
+    margin-bottom: 10px;
+  }
+
+  &__checkbox {
+    vertical-align: middle;
+    margin-right: 9px;
+    border-color: var(--grey-color);
+    border-radius: 2px;
+    width: 20.27px;
+    height: 20px;
+    accent-color: var(--dark-purple-color);
+  }
+
+  &__text {
+    line-height: 130%;
+    color: var(--dark-grey-color);
+  }
+}
+
+.price {
+  &__label {
+    margin-right: 4px;
+  }
+  
+  &__text {
+    margin-right: 6px;
+    line-height: 130%;
+    color: var(--dark-grey-color);
+  }
+
+  &__input {
+    padding: 5px 0 5px 13px;
+    outline: 1px solid var(--grey-color);
+    border: none;
+    border-radius: 2px;
+    width: 86px;
+    height: 30px;
+    transition: outline 0.3s ease-in-out, background-color 0.3s ease-in-out;
+
+   &::placeholder {
+      font-family: var(--font-family);
+      font-weight: 400;
+      font-size: var(--main-size);
+      line-height: 130%;
+      color: var(--dark-grey-color);
+    }
+
+    &:focus {
+      outline: none;
+    }
+  
+    @include hover {
+      outline: 1px solid var(--purple-color);
+    }
+
+    &:not(:placeholder-shown) {
+      outline: 1px solid var(--dark-purple-color);
+      background-color: transparent;
+    }
+  
+    &:focus-visible {
+      outline: 1px solid var(--purple-color);
+      background-color: var(--pinky-color);
+    }
+  }
+}

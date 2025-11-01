@@ -1,0 +1,142 @@
+.product {
+  border-radius: 10px;
+  background-color: var(--light-grey-color);
+
+  &__card {
+    position: relative;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  &__discount {
+    position: absolute;
+    left: 0;
+    top: 30px;
+    align-items: center;
+    justify-content: center;
+    min-width: 92px;
+    min-height: 34px;
+    background-image: url("./images/sprite2.svg#label");
+    background-position: left center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  &__discount-number {
+    font-weight: 700;
+    font-size: var(--small-size);
+    text-align: center;
+    color: var(--white-color);
+  }
+
+  &__rating {
+    position: absolute;
+    left: 30px;
+    top: 30px;
+    z-index: 1;
+    padding-left: 22.5px;
+    font-weight: 400;
+    font-size: var(--main-size);
+    line-height: 21px;
+    text-align: center;
+    color: var(--orange-color);
+
+    &::after {
+      position: absolute;
+      content: "";
+      left: 0;
+      top: 50%;
+      width: 16px;
+      height: 15px;
+      background-image: url("./images/sprite2.svg#star");
+      background-size: cover;
+      background-repeat: no-repeat;
+      transform: translateY(-50%);
+
+      @include sm {
+        width: 13px;
+        height: 12px;
+      }
+    }
+
+    @include sm {
+      left: 16px;
+      top: 16px;
+      padding-left: 18px;
+      font-size: 12px;
+      line-height: 130%;
+    }
+  }
+
+  &__content {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  &__content-big {
+    flex-grow: 1;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    @include lg {
+      flex-grow: 0;
+    }
+  }
+
+  &__content-main {
+    max-width: 225px;
+  }
+
+  &__info {
+    flex-grow: 1;
+    flex-direction: column;
+    margin-bottom: auto;
+  }
+
+  &__title {
+    line-height: 130%;
+  }
+
+  &__link {
+    color: inherit;
+  
+    // &::after {
+    //   position: absolute;
+    //   content: "";
+    //   inset: 0;
+    // }
+    // ссылка на всю карточку, но тогда не работают активные состояния для кнопки 
+  }
+
+  &__price {
+    margin-bottom: 23px;
+
+    @include sm {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__price-new {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    color: var(--orange-color);
+  }
+
+  &__price-ex {
+    font-weight: 400;
+    font-size: var(--main-size);
+    line-height: 130%;
+    text-decoration: line-through;
+    color: var(--grey-color);
+  }
+
+  &__price-text {
+    font-weight: 400;
+    font-size: var(--main-size);
+    line-height: 130%;
+    color: var(--dark-grey-color);
+  }
+}

@@ -1,0 +1,89 @@
+.useful {
+  &__list {
+    align-items: stretch;
+
+    @include sm {
+      gap: 24px;
+    }
+  }
+
+  &__item {
+    grid-column: 6 span;
+
+    &-hidden {
+      display: none;
+
+      @include lg {
+        display: block;
+      }
+
+      @include md {
+        display: none;
+      }
+
+      @include sm {
+        display: block;
+      }
+    }
+
+    &-320 {
+      display: none;
+
+      @include sm {
+        display: block;
+      }
+    }
+
+    @include lg {
+      grid-column: 3 span;
+    }
+
+    @include sm {
+      grid-column: 6 span;
+      height: 456px;
+    }
+  }
+
+  &__article{
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 10px;
+    height: 100%;
+  }
+}
+
+.article {
+  &__info {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    border-radius: 0 0 10px 10px;
+    height: 100%;
+    background-color: var(--light-grey-color);
+  }
+
+  &__title {
+    margin-bottom: 38px;
+    line-height: 138%;
+
+    @include lg {
+      margin-bottom: 31px;
+      font-size: 16px;
+    }
+  }
+
+  &__btn {
+    margin-top: auto;
+  }
+
+  &__image {
+    border-radius: 10px 10px 0 0;
+    width: 100%;
+    max-height: 426px;
+    object-fit: cover;
+
+    @include lg {
+      max-height: 202px;
+    }
+  }
+}

@@ -1,0 +1,162 @@
+.offers {
+  padding-top: var(--section-gap);
+
+  &__container {
+    position: relative;
+  }
+
+  &__item {
+    height: 100%;
+    max-width: 296px;
+
+    &-center {
+      flex-grow: 1;
+      min-width: 624px;
+
+      @include lg {
+        min-width: 296px;
+      }
+    }
+
+    &-title {
+      margin-bottom: 21px;
+    }
+
+    &-info {
+      align-items: center;
+      margin-bottom: 22px;
+      gap: 30px;
+    }
+  }
+
+  &__top-wrapper {
+    align-items: top;
+    justify-content: space-between;
+  }
+
+  &__card {
+    padding: 30px;
+    height: 511px;
+  }
+
+  &__picture {
+    margin-top: auto;
+    margin-bottom: 16px;
+    padding-top: 7px;
+    width: 100%;
+  }
+
+  &__picture-big {
+    @include lg {
+      margin-bottom: 48px;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    max-height: 215px;
+    object-fit: contain;
+  }
+
+  &__img-big {
+    max-height: 245px;
+  }
+
+  &__swiper {
+    position: relative;
+  }
+
+  &__scheme {
+    &-img {
+      width: 230px;
+      height: 107px;
+    }
+
+    @include lg {
+      display: none;
+    }
+  }
+
+  &__icon {
+    left: 0;
+    top: -50%;
+    width: 7px;
+    height: 12px;
+    stroke: var(--purple-color);
+    stroke-width: 2px;
+    transform: translate(150%, 50%);
+    transition: stroke 0.3s ease-in-out;
+  }
+
+  &__btn {
+    position: relative;
+    left: 0;
+    align-items: center;
+    border: 2px solid var(--purple-color);
+    border-radius: 100px;
+    width: 32px;
+    height: 32px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+    cursor: pointer;
+
+    &::after {
+      display: none;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    @include hover {
+      border-color: var(--purple-color);
+      background-color: var(--purple-color);
+      
+      .offers__icon {
+        stroke: var(--white-color);
+      }
+    }
+
+    &:focus-visible {
+      background-color: var(--light-purple-color);
+    }
+
+    &:focus-visible .offers__icon {
+      stroke: var(--white-color);
+    }
+
+    &:active {
+      border-color: var(--dark-purple-color); 
+      background-color: var(--dark-purple-color);
+    }
+  }
+
+  &__btn:not(:last-child) {
+    margin-right: 13px;
+  }
+
+  &__btn-wrapper {
+    @include xs {
+      position: absolute;
+      left: 50%;
+      bottom: -45px;
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.offers .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-button-disabled {
+  border-color: var(--grey-color);
+  opacity: 1;
+}
+
+.swiper-button-disabled .offers__icon {
+  stroke: var(--grey-color);
+}
+

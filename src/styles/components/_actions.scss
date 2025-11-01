@@ -1,0 +1,91 @@
+.actions {
+  margin-left: auto;
+
+  &__item {
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__item:not(:last-child) {
+    margin-right: 32px;
+  }
+
+  &__user {
+    width: 26px;
+    height: 28px;
+  
+    &-img {
+      width: inherit;
+      height: inherit;
+    }
+  }
+
+  &__basket {
+    position: relative;
+    padding-left: 11px;
+    width: 41px;
+    height: 28px;
+
+    &-img {
+      width: 30px;
+      height: inherit;
+    }
+
+    &-counter {
+      position: absolute;
+      left: 0;
+      top: 5px;
+      padding: 2px 4px 3px;
+      border-radius: 50%;
+      font-weight: 700;
+      font-size: 10px;
+      line-height: 100%;
+      color: var(--white-color);
+      background-color: #ff862f;
+    }
+  }
+
+  &__img {
+    fill: var(--purple-color);
+    transition: fill 0.3s ease-in-out;
+  }
+  
+  &__link {
+    position: relative;
+
+    &::before {
+      position: absolute;
+      content: "";
+      left: -3px;
+      top: -3px;
+      z-index: -10;
+      width: calc(100% + 6px);
+      height: calc(100% + 6px);
+      background-color: var(--light-purple-color);
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    @include hover {
+      .actions__img {
+        fill: var(--light-purple-color);
+      }
+    }
+
+    &:focus-visible::before {
+      opacity: 1;
+    }
+
+    &:focus-visible .actions__img {
+      fill: var(--white-color);
+    }
+  
+    &:active .actions__img {
+      fill: var(--dark-purple-color);
+    }
+  }
+}

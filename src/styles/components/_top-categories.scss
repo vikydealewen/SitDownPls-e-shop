@@ -1,0 +1,250 @@
+.top-categories {
+  padding-top: var(--section-gap);
+
+  &__list {
+    align-items: stretch;
+    grid-template-areas: 
+    "sofas sofas sofas sofas sofas sofas armchairs armchairs armchairs armchairs armchairs armchairs"
+    "beds beds beds beds drawers drawers drawers drawers chairs chairs chairs chairs";
+    grid-template-rows: auto auto;
+
+    @include lg {
+      grid-template-areas: 
+      "sofas sofas sofas sofas sofas sofas beds beds beds"
+      "drawers drawers drawers armchairs armchairs armchairs chairs chairs chairs";
+    }
+
+    @include md {
+      grid-template-areas: 
+      "sofas sofas sofas sofas sofas sofas"
+      "beds beds beds armchairs armchairs armchairs"
+      "drawers drawers drawers chairs chairs chairs"
+    }
+
+    @include sm {
+      row-gap: 32px;
+    }
+  }
+
+  &__item-1 {
+    grid-area: sofas;
+  }
+
+  &__item-2 {
+    grid-area: armchairs;
+  }
+
+  &__item-3 {
+    grid-area: beds;
+  }
+
+  &__item-4 {
+    grid-area: drawers;
+  }
+
+  &__item-5 {
+    grid-area: chairs;
+  }
+
+  &__item-small {
+    grid-column: 4 span;
+
+    @include lg {
+      grid-column: 3 span;
+    }
+  }
+
+  &__card {
+    position: relative;
+    flex-direction: column;
+    height: 100%;
+    padding: 30px;
+
+    @include sm {
+      padding: 16px;
+    }
+  }
+
+  &__card-big {
+    padding: 30px;
+
+    @include sm {
+      padding: 30px;
+      padding-bottom: 16px;
+    }
+  }
+
+  &__subtitle {
+    margin-bottom: 30px;
+    line-height: 138%;
+
+   &-big {
+      margin-bottom: 30px;
+      line-height: 138%;
+      
+      @include sm {
+        margin-bottom: 13px;
+        font-size: 24px;
+      }
+    }
+
+   &-link {
+      display: none;
+
+      @include sm {
+        display: inline-block;
+      }
+    }
+
+    @include lg {
+      margin-bottom: 36px;
+    }
+
+    @include sm {
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+  }
+
+  &__subtitle-drawers {
+    @include sm {
+      line-height: 104%;
+    }
+  }
+
+  &__pic-wrapper {
+    margin-bottom: 30px;
+    margin-left: -30px;
+
+    @include lg {
+      margin-bottom: 36px;
+    }
+
+    @include sm {
+      margin-right: -16px;
+      margin-bottom: 0;
+      margin-left: -16px;
+    }
+  }
+
+  &__pic-beds {
+    @include lg {
+      margin-right: -30px;
+    }
+
+    @include sm {
+      margin-right: -16px;
+    }
+  }
+
+  &__picture {
+    display: block;
+    height: 100%;
+  }
+
+  &__img {
+    height: 100%;
+    object-fit: contain;
+    object-position: left;
+  }
+
+  &__img-big {
+    max-height: 308px;
+  }
+
+  &__img-beds {
+    max-height: 202px;
+
+    @include lg {
+      width: 100%;
+      max-height: 500px;
+    }
+  }
+
+  &__img-small {
+    max-height: 202px;
+
+    @include lg {
+      max-height: 296px;
+    }
+
+    @include sm {
+      width: 100%;
+    }
+  }
+
+  &__img-other {
+    @include lg {
+      max-height: 296px;
+    }
+
+    @include sm {
+      width: 100%;
+    }
+  }
+
+  &__link {
+    margin-top: auto;
+
+    @include sm {
+      display: none;
+    }
+  }
+}
+
+.subtypes {
+  align-items: center;
+  margin-bottom: 14px;
+  row-gap: 15px;
+
+  &-small {
+    flex-wrap: wrap;
+  }
+
+  &-big {
+    flex-wrap: no-wrap;
+  }
+
+  &__item:not(:last-child) {
+    margin-right: 30px;
+
+    @include sm {
+      margin-right: 20px;
+    }
+  }
+
+  &__link {
+    display: block;
+    font-weight: 400;
+    font-size: var(--small-size);
+    font-style: normal;
+    line-height: 100%;
+    color: var(--grey-color);
+
+    @include sm {
+      font-size: 10px;
+    }
+  }
+
+  &-big__item a {
+    @include sm {
+      font-size: var(--small-size);
+    }
+  }
+
+  @include sm {
+    align-items: flex-start;
+    margin-bottom: 8px;
+    row-gap: 4px;
+  }
+}
+
+.wrapper-big {
+  margin-bottom: 30px;
+
+  @include sm {
+    margin-right: -30px;
+    margin-bottom: 0;
+    margin-left: -30px;
+  }
+}

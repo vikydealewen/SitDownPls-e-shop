@@ -1,0 +1,133 @@
+.search {
+  &__form {
+    position: relative;
+    width: 100%
+  }
+
+  &__input {
+    position: relative;
+    padding: 22px 32px;
+    padding-left: 60px;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    background-color: var(--light-grey-color);
+    transition: background-color 0.3s ease-in-out, outline 0.3s ease-in-out;
+
+    &::-ms-clear {  
+      display: none; 
+      width : 0; 
+      height: 0; 
+    }
+
+    &::-ms-reveal {  
+      display: none; 
+      width : 0; 
+      height: 0; 
+    }
+
+    &::-webkit-search-cancel-button { 
+      display: none; 
+    }
+      
+    &::placeholder {
+      font-family: var(--font-family);
+      font-size: 16px;
+      font-style: normal;
+      line-height: 120%;
+      color: var(--grey-color);
+    }
+
+    &:focus {
+      outline: none;
+    }
+  
+    @include hover {
+      background-color: var(--greyish-color);
+    }
+  
+    &:focus-visible {
+      outline: 2px solid var(--purple-color);
+      background-color: var(--light-pinky-color);
+    }
+
+    // &:active {
+    //   &:not(:placeholder-shown) {
+    //     outline: none;
+    //     background-color: var(--light-grey-color);
+    //   }
+    // }
+    // не работает!!!
+
+    &:placeholder-shown + .search__icon {
+      fill: var(--grey-color);
+    }
+  }
+
+  &__icon {
+    position: absolute;
+    left: 32px;
+    top: 50%;
+    z-index: 10;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    fill: var(--dark-purple-color);
+    transform: translateY(-50%);
+  }
+
+  &__btn {
+    position: absolute;
+    right: 32px;
+    top: 50%;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    padding-left: 1px;
+    border: 2px solid var(--purple-color);
+    border-radius: 100px;
+    width: 32px;
+    height: 32px;
+    background-color: transparent;
+    transform: translateY(-50%);
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+    cursor: pointer;
+
+    &-icon {
+      width: 7px;
+      height: 12px;
+      stroke: var(--purple-color);
+      stroke-width: 2px;
+      transition: stroke 0.3s ease-in-out;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    @include hover {
+      background-color: var(--purple-color);
+      
+      .search__btn-icon {
+        stroke: var(--white-color);
+      }
+    }
+
+    &:focus-visible {
+      background-color: var(--light-purple-color);
+    }
+
+    &:focus-visible .search__btn-icon {
+      stroke: var(--white-color);
+    }
+
+    &:active {
+      border-color: var(--dark-purple-color); 
+      background-color: var(--dark-purple-color);
+    }
+
+    &:active .search__btn-icon {
+      stroke: var(--white-color);
+    }
+  }
+}

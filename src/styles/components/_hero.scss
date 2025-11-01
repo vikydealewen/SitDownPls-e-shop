@@ -1,0 +1,71 @@
+.hero {
+  padding-top: 30px;
+
+  &__container {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: image-set(
+      url("/images/hero-bg.jpg") 1x,
+      url("/images/hero-bg@2x.jpg") 2x);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @include lg {
+      background-image: image-set(
+        url("/images/hero-bg-1024.jpg") 1x,
+        url("/images/hero-bg-1024@2x.jpg") 2x);
+      background-position: bottom center;
+    }
+  
+    @include md {
+      background-image: image-set(
+        url("/images/hero-bg-768.jpg") 1x,
+        url("/images/hero-bg-768@2x.jpg") 2x);
+    }
+  
+    @include xs {
+      position: relative;
+      padding-top: 28px;
+      padding-bottom: 126px;
+      background-image: image-set(
+        url("/images/hero-bg-320.jpg") 1x,
+        url("/images/hero-bg-320@2x.jpg") 2x);
+    }
+  }
+
+  &__wrapper {
+    grid-column: 5 span;
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 49px;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: normal;
+    color: var(--grey-color);
+
+    @include xs {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 20px;
+    }
+  }
+
+  &__btn {
+    @include xs {
+      position: absolute;
+      bottom: -92px;
+      width: calc(100% - 24px);
+    }
+  }
+
+  @include lg {
+    padding-top: 32px;
+  }
+
+  @include xs {
+    padding-bottom: 91px;
+  }
+}

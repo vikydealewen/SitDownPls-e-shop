@@ -1,0 +1,179 @@
+.header {
+  &__container {
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    grid-template-areas: 
+    "tel tel sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav"
+    "logo logo menu menu menu menu menu menu menu menu menu menu"
+    "search search search search search search search search search search actions actions";
+    grid-template-rows: 50px 27px auto;
+    gap: 32px;
+
+    @include lg {
+      grid-template-areas:
+      "tel tel . . . . . . ."
+      "gap-1 gap-1 gap-1 gap-1 gap-1 gap-1 gap-1 gap-1 gap-1"
+      "sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav actions actions"
+      "gap-2 gap-2 gap-2 gap-2 gap-2 gap-2 gap-2 gap-2 gap-2"
+      "logo logo menu menu menu menu menu menu menu"
+      "gap-3 gap-3 gap-3 gap-3 gap-3 gap-3 gap-3 gap-3 gap-3"
+      "search search search search search search search . .";
+      grid-template-columns: (auto-fill, minmax(77px, 1fr));
+      grid-template-rows: 41px 17px 50px 32px 28px 32px auto;
+      row-gap: 0;  
+    }
+
+    @include md {
+      grid-template-areas:
+      "tel tel . . . ."
+      "gap-1 gap-1 gap-1 gap-1 gap-1 gap-1"
+      "sub-nav sub-nav sub-nav sub-nav sub-nav sub-nav"
+      "gap-2 gap-2 gap-2 gap-2 gap-2 gap-2"
+      "logo logo . . actions actions"
+      "gap-3 gap-3 gap-3 gap-3 gap-3 gap-3"
+      "menu menu menu menu menu menu"
+      "gap-4 gap-4 gap-4 gap-4 gap-4 gap-4"
+      "search search search search search search";
+      grid-template-columns: (auto-fill, minmax(77px, 1fr));
+      grid-template-rows: 41px 17px 50px 32px 28px 32px 20px 34px auto;
+    }
+
+    @include sm {
+      grid-template-areas:
+      ". logo logo logo logo ."
+      "gap-1 gap-1 gap-1 gap-1 gap-1 gap-1"
+      "tel tel tel actions actions actions"
+      "gap-2 gap-2 gap-2 gap-2 gap-2 gap-2"
+      "menu menu menu menu menu menu"
+      "gap-3 gap-3 gap-3 gap-3 gap-3 gap-3"
+      "search search search search search search";
+      // grid-template-columns: (auto-fill, minmax(36px, 1fr));
+      grid-template-rows: 50px 16px 50px 17px 20px 16px auto;
+    }
+  }
+
+  &__stripe {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    z-index: -10;
+    width: 100%;
+    height: 50px;
+    background-color: var(--light-grey-color);
+
+    @include lg {
+      top: 58px;
+    }
+
+    @include sm {
+      top: 0;
+    }
+  }
+
+  &__gap-1 {
+    position: relative;
+    display: none;
+    grid-area: gap-1;
+
+    @include lg {
+      display: block;
+    }
+
+    @include xs {
+      &::after {
+        position: absolute;
+        content: "";
+        left: -12px;
+        bottom: -16px;
+        width: calc(100vw - 24px);
+        height: 1px;
+        background-color: var(--light-grey-color);
+      }
+    }
+  }
+
+  &__gap-2 {
+    position: relative;
+    display: none;
+    grid-area: gap-2;
+
+    @include lg {
+      display: block;
+    }
+
+    @include xs{
+      &::after {
+        position: absolute;
+        content: "";
+        left: -12px;
+        top: -16px;
+        width: calc(100vw - 24px);
+        height: 1px;
+        background-color: var(--light-grey-color);
+      }
+    }
+  }
+
+  &__gap-3 {
+    display: none;
+    grid-area: gap-3;
+
+    @include lg {
+      display: block;
+    }
+  }
+
+  &__gap-4 {
+    display: none;
+    grid-area: gap-4;
+
+    @include md {
+      display: block;
+    }
+
+    @include sm {
+      display: none;
+    }
+  }
+
+
+  &__tel {
+    grid-area: tel;
+  }
+
+  &__sub-nav {
+    grid-area: sub-nav;
+  }
+
+  &__logo {
+    grid-area: logo;
+
+    @include md {
+      align-self: flex-end;
+    }
+
+    @include sm {
+      align-self: center;
+      margin: 0 auto;
+    }
+  }
+
+  &__nav {
+    grid-area: menu;
+  }
+
+  &__search {
+    grid-area: search;
+  }
+
+  &__actions {
+    grid-area: actions;
+  }
+}
+
+
+
+
+

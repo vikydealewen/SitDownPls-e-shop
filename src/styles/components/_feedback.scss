@@ -1,0 +1,142 @@
+.feedback {
+  &__title {
+    margin-bottom: 9px;
+  }
+
+  &__info {
+    grid-column: 6 span;
+
+    @include lg {
+      grid-column: 4 span;
+    }
+
+    @include sm {
+      grid-column: 6 span;
+    }
+  }
+
+  &__img {
+    grid-column: 6 span;
+    background-image: image-set(
+      url("/images/feedback.jpg") 1x,
+      url("/images/feedback@2x.jpg") 2x);
+    background-position: 0 -18px;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    @include lg {
+      grid-column: 5 span;
+      background-position: 0 35px;
+    }
+
+    @include md {
+      grid-column: 2 span;
+      background-image: image-set(
+        url("/images/feedback-768.jpg") 1x,
+        url("/images/feedback-768@2x.jpg") 2x);
+      background-position: 3px -20px;
+    }
+
+    @include xs {
+      display: none;
+    }
+  }
+
+  &__descr {
+    margin-bottom: 15px;
+    line-height: 1.4;
+
+    @include sm {
+      line-height: 1.34;
+    }
+  }
+
+  &__btn {
+    margin-bottom: 12px;
+    padding: 19px 35px;
+    font-weight: 600;
+
+    @include sm {
+      margin-bottom: 13px;
+    }
+  }
+}
+
+.form {
+  &__label {
+    position: relative;
+    display: block;
+  }
+
+  &__label:not(:last-child) {
+    margin-bottom: 30px;
+  }
+
+  &__input {
+    padding: 18px;
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    background-color: var(--light-grey-color);
+    transition: background-color 0.3s ease-in-out, outline 0.3s ease-in-out;
+  
+    &::placeholder {
+      font-family: var(--font-family);
+      font-size: 16px;
+      font-style: normal;
+      line-height: 250%;
+      color: var(--grey-color);
+    }
+
+    &:focus {
+      outline: none;
+    }
+  
+    @include hover {
+      background-color: var(--greyish-color);
+    }
+  
+    &:focus-visible {
+      outline: 2px solid var(--purple-color);
+      background-color: var(--light-pinky-color);
+    }
+  }
+
+  &__label-checkbox {
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  &__checkbox {
+    margin-right: 6px;
+    width: 14px;
+    height: 14px;
+    accent-color: var(--purple-color);
+  }
+  
+  &__text {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--dark-color);
+    transition: color 0.3s ease-in-out;
+
+    @include sm {
+      font-size: 12px;
+    }
+  }
+
+  &__link {
+    text-decoration: underline;
+    color: var(--purple-color);
+    transition: outline 0.3s ease-in-out;
+
+    &:focus {
+      outline: none;
+    }
+
+    &:focus-visible {
+      outline: 1px solid var(--purple-color);
+    }
+  }
+}

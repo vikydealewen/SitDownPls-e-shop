@@ -1,0 +1,36 @@
+.sub-nav {
+  margin-left: auto;
+  white-space: nowrap;
+
+  &__list {
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__item { 
+    line-height: 0;
+  }
+
+  &__item:not(:last-child) {
+    margin-right: 65px;
+
+    @include lg{
+      margin: 0;
+    }
+  }
+
+  &__link {
+    font-size: var(--small-size);
+    font-style: normal;
+    line-height: var(--small-size);
+    color: var(--grey-color);
+  }
+
+  @include lg {
+    margin: 0;
+  }
+
+  @include sm {
+    display: none;
+  }
+}

@@ -1,0 +1,35 @@
+:root {
+  // common
+  --font-family: "OpenSans", sans-serif;
+  --second-family: "PlayfairDisplay", sans-serif;
+  --content-width: 1280px;
+  --container-offset: 320px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+  --offset: 32px;
+  --section-gap: 70px;
+  
+  //sizes
+  --small-size: 14px;
+  --main-size: 16px;
+  --title-size: 32px;
+  --subtitle-size: 24px;
+
+  // colors
+  --orange-color: #FF862F;
+  --light-color: #FFBD59;
+  --bone-color: #FFF5D1;
+  --brownish-color: #BB370E;
+  --purple-color: #A65CF0;
+  --light-purple-color: #C998FB;
+  --dark-purple-color: #7033AC;
+  --pinky-color: #EBD1FF;
+  --light-pinky-color: #F8EFFF;
+  --grey-color: #999;
+  --dark-grey-color: #666;
+  --light-grey-color: #F6F6F6;
+  --greyish-color: #EAEAEA;
+  --green-color: #B8EC64;
+  --dark-color:#333; 
+  --black-color: #000;
+  --white-color: #fff;
+}

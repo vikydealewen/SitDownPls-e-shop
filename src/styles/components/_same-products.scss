@@ -1,0 +1,96 @@
+.same-products {
+  padding-bottom: 70px;
+
+  &__title {
+    margin-bottom: 24px;
+    font-size: 24px;
+    line-height: 130%;
+  }
+
+  &__list {
+    align-items: stretch;
+  }
+
+  &__item {
+    grid-column: span 3;
+    height: 420px;
+
+    @include sm {
+      max-height: 278px;
+    }
+  }
+
+  &__item-info {
+    margin-bottom: 23px;
+
+    @include sm {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__item-title {
+    margin-bottom: 23px;
+
+    @include sm {
+      margin-bottom: 16px;
+    }
+
+    @include xs {
+      font-size: var(--main-size);
+    }
+  }
+
+  &__card {
+    position: relative;
+    padding: 58px 30px 30px;
+    height: 100%;
+
+    @include sm {
+      justify-content: space-between;
+      padding: 16px;
+      padding-top: 43px;
+    }
+  }
+
+  &__picture {
+    margin: auto -12px 16px;
+
+    @include sm {
+      margin: 0;
+      margin-bottom: 10px;
+      width: 100%;
+      height: 53px;
+    }
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    max-height: 125px;
+    object-fit: contain;
+    
+    @include sm {
+      height: inherit;
+    }
+  }
+
+  &__btn {
+    @include sm {
+      margin-top: auto;
+      align-self: center;
+      padding: 12px 25px;
+    }
+  }
+}
+
+.same-products__item.hidden {
+  @include lg {
+    display: none;
+  }
+}
+
+.same-products__item.hidden-768 {
+  @include md {
+    display: none;
+  }
+}

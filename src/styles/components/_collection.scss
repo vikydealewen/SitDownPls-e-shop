@@ -1,0 +1,88 @@
+.collection {
+  padding-bottom: 0;
+  
+  &__container {
+    padding-top: 153px;
+    padding-bottom: 150px;
+    background-image: image-set(
+      url("/images/banner.jpg") 1x,
+      url("/images/banner@2x.jpg") 2x);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @include lg {
+      background-image: image-set(
+        url("/images/banner-1024.jpg") 1x,
+        url("/images/banner-1024@2x.jpg") 2x);
+    }
+  
+    @include md {
+      background-image: image-set(
+        url("/images/banner-768.jpg") 1x,
+        url("/images/banner-768@2x.jpg") 2x);
+    }
+  
+    @include xs {
+      padding-top: 28px;
+      padding-bottom: 112px;
+      background-image: image-set(
+        url("/images/banner-320.jpg") 1x,
+        url("/images/banner-320@2x.jpg") 2x)
+    }
+
+    @include xs {
+      position: relative;
+    }
+  }
+
+  &__wrapper {
+    grid-column: 5 span;
+
+    @include sm {
+      grid-column: 4 span;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--second-family);
+    font-weight: 900;
+    font-size: 60px;
+    line-height: 120%;
+    color: #D5B986;
+
+    @include xs {
+      font-size: 24px;
+    }
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 49px;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 120%;
+    color: var(--white-color);
+
+    @include xs {
+      margin: 0;
+      font-size: 16px;
+    }
+  }
+
+  &__btn {
+    padding: 22px 31.5px;
+
+    @include xs {
+      position: absolute;
+      left: 12px;
+      bottom: -90px;
+      width: calc(100% - 24px);
+    }
+  }
+
+  @include xs {
+    padding-bottom: 92px;
+  }
+}

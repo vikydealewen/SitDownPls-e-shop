@@ -1,0 +1,79 @@
+<header class="header header--position fixed-block">
+  <div class="container header__container grid">
+    <div class="header__stripe"></div>
+
+    <a class="header__tel tel flex" aria-label="Телефон" href="tel:+7(495)885-45-47">
+      <svg class="tel__img">
+        <use xlink:href="./images/sprite1.svg#phone"></use>
+      </svg>
+      +7 (495) 885-45-47
+    </a>
+
+    <div class="header__gap header__gap-1"></div>
+    <div class="header__gap header__gap-2"></div>
+    <div class="header__gap header__gap-3"></div>
+    <div class="header__gap header__gap-4"></div>
+
+    <nav class="header__sub-nav sub-nav" title="Дополнительная навигация">
+      <ul class="list-reset sub-nav__list flex">
+        <li class="sub-nav__item"><a href="#" class="sub-nav__link ls-light">О компании</a></li>
+        <li class="sub-nav__item"><a href="#" class="sub-nav__link ls-light">Гарантия и возврат</a></li>
+        <li class="sub-nav__item"><a href="#" class="sub-nav__link ls-light">Корпоративным клиентам</a></li>
+        <li class="sub-nav__item"><a href="#" class="sub-nav__link ls-light">Дизайн-решение</a></li>
+      </ul>
+    </nav>
+
+    <a class="logo header__logo" href="index.html" aria-label="Логотип SitDownPls">
+      <img src="./images/logo.svg" alt="Логотип SitDownPls" class="logo__img">
+    </a>
+
+    <nav class="header__nav nav" title="Основаня навигация">
+      <ul class="list-reset nav__list flex">
+        <li class="nav__item"><a href="catalog.html" class="nav__link">Каталог</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Магазины</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Шоу-рум</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Доставка и оплата</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Дисконт</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="search header__search flex">
+      <form id="search-form" class="search__form form">
+        <label class="search__label visually-hidden">
+          Форма поиска по сайту
+        </label>
+        <input id="search-input" class="search__input" type="search" name="search" placeholder="Я хочу купить...">
+        <svg class="search__icon">
+          <use xlink:href="./images/sprite1.svg#search"></use>
+        </svg>
+        <button class="header__btn search__btn btn-next flex" type="submit" id="search-btn" aria-label="Начать поиск по сайту">
+          <svg class="search__btn-icon btn-next__icon">
+            <use xlink:href="./images/sprite1.svg#arrow-next"></use>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <ul class="header__actions actions list-reset flex">
+      <li class="actions__item flex">
+        <a class="header__user actions__user user actions__link" href="#" aria-label="Личный кабинет">
+          <svg class="actions__user-img user__img actions__img">
+            <use xlink:href="./images/sprite1.svg#user"></use>
+          </svg>
+        </a>
+      </li>
+
+      <li class="actions__item flex">
+        <a class="header__basket actions__basket basket actions__link" href="#" aria-label="Корзина">
+          <svg class="actions__basket-img basket__img actions__img">
+            <use xlink:href="./images/sprite1.svg#cart"></use>
+          </svg>
+          <span class="actions__basket-counter">
+            0
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>

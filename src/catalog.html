@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="../images/favicon.svg" type="image/x-icon">
+  <title>SitDownPls - Каталог товаров</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <div class="section catalog">
+        @include('partials/catalog-breadcrumps.html')
+        <div class="catalog__container container grid">
+          @include('partials/catalog-left.html')
+          @include('partials/catalog-right-top.html')
+          @include('partials/catalog-list.html')
+        </div>
+      </div>
+    </main>
+    @include('partials/footer.html')
+  </div>
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

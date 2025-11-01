@@ -1,0 +1,77 @@
+.nav {
+  margin-left: auto;
+  white-space: nowrap;
+
+  &__list {
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__item:not(:last-child) {
+    margin-right: 92px;
+
+    @include lg-max {
+      margin-right: 41px;
+    }
+
+    @include md {
+      margin: 0;
+    }
+
+    @include sm {
+      margin-right: 31px;
+    }
+  }
+
+  &__link {
+    position: relative;
+    font-size: var(--main-size);
+    font-style: normal;
+    color: var(--black-color);
+    transition: color 0.3s ease-in-out;
+
+    &::before {
+      position: absolute;
+      content: "";
+      left: -8px;
+      top: 0;
+      z-index: -5;
+      width: calc(100% + 16px);
+      height: 100%;
+      background-color: transparent;
+      transition: background-color 0.3s ease-in-out;
+    }
+
+    &:focus {
+      outline: none;
+    }
+  
+    @include hover {
+      color: var(--purple-color);
+    }
+  
+    &:focus-visible::before {
+      background-color: var(--pinky-color);
+    }
+  
+    &:active {
+      color: var(--dark-purple-color);
+    }
+
+    @include sm {
+      font-size: var(--small-size);
+    }
+  }
+
+  @include md {
+    margin: 0;
+  }
+
+  @include sm {
+    overflow-x: auto;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}

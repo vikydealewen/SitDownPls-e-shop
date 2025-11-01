@@ -1,0 +1,360 @@
+.good {
+  padding-top: 18px;
+  padding-bottom: 83px;
+
+  &__breadcrumps {
+    margin-bottom: 46px;
+
+    @include lg {
+      margin-bottom: 34px;
+    }
+
+    @include md {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__container {
+    row-gap: 111px;
+
+    @include lg {
+      row-gap: 82px;
+    }
+
+    @include md {
+      row-gap: 32px;
+    }
+  }
+
+  &__img-wrapper {
+    align-items: center;
+    grid-column: 6 span;
+
+    @include lg {
+      grid-column: 5 span;
+    }
+
+    @include md {
+      grid-column: 6 span;
+    }
+  }
+
+  &__info {
+    grid-column: 6 span;
+
+    @include lg {
+      grid-column: 4 span;
+    }
+
+    @include md {
+      grid-column: 6 span;
+      padding: 50px 0;
+    }
+
+    @include sm {
+      margin-top: -16px;
+      padding: 0;
+    }
+  }
+
+  &__mechanism {
+    grid-column: 6 span;
+
+    @include lg {
+      grid-column: 5 span;
+    }
+
+    @include sm {
+      grid-column: 6 span;
+    }
+  }
+
+  &__characteristics {
+    grid-column: 6 span;
+
+    @include lg {
+      grid-column: 4 span;
+    }
+
+    @include md {
+      grid-column: 6 span;
+    }
+  }
+
+  &__picture {
+    width: 100%;
+  }
+
+  &__img {
+    width: inherit;
+  }
+
+  &__rating {
+    position: relative;
+    margin-bottom: 2px;
+    padding-left: 22.5px;
+    font-weight: 400;
+    font-size: var(--main-size);
+    line-height: 21px;
+    text-align: center;
+    color: var(--orange-color);
+
+    &::after {
+      position: absolute;
+      content: "";
+      left: 0;
+      top: 50%;
+      width: 16px;
+      height: 15px;
+      background-image: url("./images/sprite2.svg#star");
+      background-size: cover;
+      background-repeat: no-repeat;
+      transform: translateY(-50%);
+    }
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 4px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    color: var(--dark-color);
+
+    @include sm {
+      margin-bottom: 8px;
+      font-size: var(--main-size);
+    }
+  }
+
+  &__descr {
+    display: inline-block;
+    margin-bottom: 21px;
+    font-weight: 400;
+    font-size: var(--small-size);
+    line-height: 100%;
+    color: var(--grey-color);
+
+    @include sm {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__main-price {
+    margin: 0;
+    margin-bottom: 21px;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 130%;
+    color: var(--dark-color);
+
+    @include sm {
+      margin-bottom: 16px;
+      font-size: 24px;
+    }
+  }
+
+  &__btn-buy {
+    display: block;
+    margin-bottom: 12px;
+    padding: 19px 35px;
+    font-weight: 600;
+
+    @include sm {
+      width: 100%;
+    }
+  }
+
+  &__btn-add {
+    padding: 0 30px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: var(--main-size);
+    line-height: 130%;
+    color: var(--purple-color);
+    background-color: transparent;
+    transition: color 0.3s ease-in-out, outline 0.3s ease-in-out;
+
+    @include sm {
+      width: 100%;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &:hover {
+      color: var(--light-purple-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--purple-color);
+    }
+
+    &:active {
+      outline: none;
+      color: var(--dark-purple-color);
+    }
+  }
+
+  @include lg {
+    padding-top: 20px;
+    padding-bottom: 69px;
+  }
+
+  @include md {
+    padding-top: 23px;
+    padding-bottom: 34px;
+  }
+
+  @include sm {
+    padding-bottom: 70px;
+  }
+}
+
+.mechanism {
+  flex-direction: column;
+
+  &__title {
+    margin: 0;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: var(--main-size);
+    line-height: 100%;
+    color: var(--dark-color);
+  }
+
+  &__descr {
+    margin-bottom: 32px;
+  }
+
+  &__paragraph {
+    margin: 0;
+    font-weight: 400;
+    font-size: var(--small-size);
+    line-height: 25px;
+    color: var(--dark-color);
+
+    &:not(:last-child) {
+      margin-bottom: 9px;
+    }
+  }
+
+  &__img-wrapper {
+    flex: 0 1 auto;
+    margin-top: auto;
+  }
+
+  &__img {
+    width: 247px;
+    height: 113px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    &:not(:last-child) {
+      margin-right: 32px;
+
+      @include lg {
+        margin-right: 28px;
+      }
+
+      @include sm {
+        margin-right: 16px;
+      }
+    }
+
+    &-1 {
+      background-image: image-set(
+        url("/images/mechanism-1.jpg") 1x,
+        url("/images/mechanism-1@2x.jpg") 2x);
+    }
+
+    &-2 {
+      background-image: image-set(
+      url("/images/mechanism-2.jpg") 1x,
+      url("/images/mechanism-2@2x.jpg") 2x);
+    }
+
+    @include lg {
+      height: 110px;
+      max-width: 243px;
+    }
+
+    @include sm {
+      height: 64px;
+    }
+  }
+}
+
+.characteristics {
+  &__item {
+    @include sm {
+      flex-direction: column;
+
+      &:not(:last-child) {
+        margin-bottom: 8px;
+      }
+    }
+  }
+
+  &__left {
+    flex-grow: 1;
+    align-items: center;
+    max-width: 52.5%;
+
+    @include lg {
+      max-width: 47%;
+    }
+
+    @include md {
+      max-width: 65.5%;
+    }
+  }
+
+  &__name {
+    display: inline-block;
+    font-weight: 400;
+    font-size: var(--small-size);
+    line-height: 25px;
+    color: var(--grey-color);
+
+    @include sm {
+      font-size: 10px;
+      line-height: 14px;
+    }
+  }
+
+  &__dotes {
+    position: relative;
+    display: inline-block;
+    flex-grow: 1;
+
+    &::after {
+      position: absolute;
+      content: "";
+      left: 0;
+      bottom: -6px;
+      border-bottom: 2px dotted var(--grey-color);
+      width: 100%;
+      font-weight: 400;
+      font-size: 5px;
+      letter-spacing: 0.6em;
+    }
+
+    @include sm {
+      display: none;
+    }
+  }
+
+  &__value {
+    font-weight: 400;
+    font-size: var(--small-size);
+    line-height: 25px;
+    color: var(--dark-color);
+
+    @include sm {
+      line-height: 19px;
+    }
+  }
+}

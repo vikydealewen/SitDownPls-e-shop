@@ -1,0 +1,51 @@
+<section class="feedback section">
+  <div class="feedback__container container">
+    <h2 class="section__title feedback__title">
+      Мы всегда вам рады!
+    </h2>
+    <div class="feedback__wrapper grid">
+      <div class="feedback__info">
+        <p class="section__descr feedback__descr">
+          Безусловно, новая модель организационной деятельности в значительной степени обусловливает важность распределения внутренних резервов и ресурсов.
+        </p>
+
+        <form id="feedback-form" class="feedback__form form">
+          <label class="form__label">
+            <span class="visually-hidden">
+              Введите имя
+            </span>
+            <input id="name-input" class="form__input" data-type="name" type="text" name="name" placeholder="Как вас зовут?" aria-label="поле ввода имени">
+          </label>
+
+          <label class="form__label">
+            <span class="visually-hidden">
+              Введите номер телефона
+            </span>
+            <input id="tel-input" class="form__input" data-type="tel" type="tel" name="tel" placeholder="Ваш телефон" aria-label="поле ввода номера телефона">
+          </label>
+
+          <label class="form__label">
+            <span class="visually-hidden">
+              Введите e-mail
+            </span>
+            <input id="email-input" class="form__input" data-type="email" type="email" name="email" placeholder="Ваш e-mail" aria-label="поле ввода электронной почты">
+          </label>
+
+          <button id="form-btn" class="btn feedback__btn btn-dark" type="submit" >
+            Отправить
+          </button>
+
+          <label class="form__label form__label-checkbox flex" aria-label="Согласен">
+            <input id="form-checkbox" class="form__checkbox checkbox" type="checkbox" name="agreement" checked required>
+            <span class="form__text">Принимаю 
+              <a class="form__link" href="#">
+                пользовательское соглашение
+              </a>
+            </span>
+          </label>
+        </form>
+      </div>
+      <div class="feedback__img"></div>
+    </div>
+  </div>
+</section>
